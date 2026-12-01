@@ -14,17 +14,17 @@ The three missions are about three different mutations Missense, Nonsense and Fr
 - **Nonsense mutations change** an amino acid which results the group to be changed into a stop codon. 
 
 ## How to play
-Run the code and you will see a screen with two DNA sequences, one is a reference the other is the mutated one that you need to fix
+Run the code and you will see a screen with two DNA sequences, one is a reference the other is the mutated one that you need to fix.
 
-You will also see a bar in the middle which you will need to type into
+You will also see a bar in the middle which you will need to type into.
 
-Take a look at the mutated DNA and see if any bases are in the wrong place
+Take a look at the mutated DNA and see if it corresponds to the reference DNA.
 
-If you see which one it is, enter the position number which the base is located at 
+When you identify the mutation, enter the postion number (base) in which it is located. 
 
-Once you enter the correct position number you will need to choose a new base to replace the old one with
+Once you enter the correct position number you will need to choose a new base to replace the old one with.
 
-Once you have entered the correct base you will be taken to the next mission
+Once you have entered the correct base you will be taken to the next mission.
 
 Complete the rest of the missions and you are done!
 
@@ -62,7 +62,7 @@ Complete the rest of the missions and you are done!
 1. Make sure Python is installed on your computer.
 2. Open the `Gene_Fix_Game.py` file in VS Code or another Python IDE.
 3. Run the program.
-4. You will see the game start screen
+4. You will see the game start screen.
 
 ## Authors
 Ana Sofía Ochoa and Nika Ghanbari
