@@ -40,8 +40,8 @@ Complete the rest of the missions and you are done!
 
 **repair_dna (dna, position, base, mission):** Converts the player's position into a Python index by subtracting 1. Then it uses string slicing to repair the DNA: 
 
--dna[:index] + base + dna[index + 1:] replaces an existing nucleotide.
--dna[:index] + base + dna[index:] inserts a missing nucleotide without removing another one.
+- dna[:index] + base + dna[index + 1:] replaces an existing nucleotide.
+- dna[:index] + base + dna[index:] inserts a missing nucleotide without removing another one.
 
 **for mission in range(3):** Runs the three missions by accessing the corresponding information from the lists.
 
