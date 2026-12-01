@@ -7,11 +7,11 @@ It is a game with three different missions for you to complete.
 
 The three missions are about three different mutations Missense, Nonsense and Frameshift. 
 
-- Missense mutations are when a single amino acid base is switched for a different one.
+- **Missense mutations** are when a single amino acid base is switched for a different one.
 
-- Frameshift mutations shift three grouped amino acids and alter them.
+- **Frameshift mutations** shift three grouped amino acids and alter them.
 
-- Nonsense mutations change an amino acid which results the group to be changed into a stop codon. 
+- **Nonsense mutations change** an amino acid which results the group to be changed into a stop codon. 
 
 ## How to play
 Run the code and you will see a screen with two DNA sequences, one is a reference the other is the mutated one that you need to fix
