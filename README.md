@@ -66,7 +66,9 @@ Complete the rest of the missions and you are done!
 
 ## Authors
 Ana Sofía Ochoa and Nika Ghanbari
+
 COMP 115 — Capilano University
+
 Fall 2026
 
 
