@@ -5,21 +5,27 @@
 For our second project in comp 115 we decided to do a game about genetics called Gene Fix. 
 It is a game with three different missions for you to complete.
 
-- The three missions are about three different mutations Missense, Nonsense and Frameshift. 
+The three missions are about three different mutations Missense, Nonsense and Frameshift. 
 
-Missense mutations are when a single amino acid base is switched for a different one.
+- Missense mutations are when a single amino acid base is switched for a different one.
 
-Frameshift mutations shift three grouped amino acids and alter them.
+- Frameshift mutations shift three grouped amino acids and alter them.
 
-Nonsense mutations change an amino acid which results the group to be changed into a stop codon. 
+- Nonsense mutations change an amino acid which results the group to be changed into a stop codon. 
 
 # How to play
 Run the code and you will see a screen with two DNA sequences, one is a reference the other is the mutated one that you need to fix
+
 You will also see a bar in the middle which you will need to type into
+
 Take a look at the mutated DNA and see if any bases are in the wrong place
+
 If you see which one it is, enter the position number which the base is located at 
+
 Once you enter the correct position number you will need to choose a new base to replace the old one with
+
 Once you have entered the correct base you will be taken to the next mission
+
 Complete the rest of the missions and you are done!
 
 
