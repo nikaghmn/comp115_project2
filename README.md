@@ -64,5 +64,10 @@ Complete the rest of the missions and you are done!
 3. Run the program.
 4. You will see the game start screen
 
+## Authors
+Ana Sofía Ochoa and Nika Ghanbari
+COMP 115 — Capilano University
+Fall 2026
+
 
 
