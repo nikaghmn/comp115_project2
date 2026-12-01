@@ -30,22 +30,28 @@ Complete the rest of the missions and you are done!
 
 
 ## How the code works:
-Lists (references, mutations, titles, explanations): Store the information for the three missions. Each index represents a different mission 
-Dictionary(colors): connect each nucleotide (A,C,T,G) to its corresponding color.
-write_text(pen, text, x, y): this function displays the texts at a specific position in the Turtle window using x and y coordinates. 
-draw_DNA: Loops through the DNA sequence, and draws a colored circle for each nucleotide. The x-coordinate increases by 36 after each iteration to place the circles next to each other. 
-repair_dna (dna, position, base, mission): Converts the player's position into a Python index by subtracting 1. Then it uses string slicing to repair the DNA: 
-dna[:index] + base + dna[index + 1:] replaces an existing nucleotide.
-dna[:index] + base + dna[index:] inserts a missing nucleotide without removing another one.
+**Lists (references, mutations, titles, explanations):** Store the information for the three missions. Each index represents a different mission 
 
-for mission in range(3): Runs the three missions by accessing the corresponding information from the lists.
-while dna != reference: Repeats the repair process until the mutated DNA matches the reference DNA. 
+**Dictionary(colors):** connect each nucleotide (A,C,T,G) to its corresponding color.
 
-screen.numinput() and screen.textinput(): Allow the player to enter the nucleotide position and the correct base. The strip() and upper() methods remove extra spaces and convert lowercase letters to uppercase.
+**write_text(pen, text, x, y):** this function displays the texts at a specific position in the Turtle window using x and y coordinates. 
 
-if repaired == reference: Compares the repaired DNA with the original reference sequence. If they match, the mission is completed; otherwise, the player tries again. 
+**draw_DNA:** Loops through the DNA sequence, and draws a colored circle for each nucleotide. The x-coordinate increases by 36 after each iteration to place the circles next to each other. 
 
-pen.clear() and screen.update(): Remove previous drawings and refresh the window to display new information.
+**repair_dna (dna, position, base, mission):** Converts the player's position into a Python index by subtracting 1. Then it uses string slicing to repair the DNA: 
+
+-dna[:index] + base + dna[index + 1:] replaces an existing nucleotide.
+-dna[:index] + base + dna[index:] inserts a missing nucleotide without removing another one.
+
+**for mission in range(3):** Runs the three missions by accessing the corresponding information from the lists.
+
+**while dna != reference:** Repeats the repair process until the mutated DNA matches the reference DNA. 
+
+**screen.numinput() and screen.textinput():** Allow the player to enter the nucleotide position and the correct base. The strip() and upper() methods remove extra spaces and convert lowercase letters to uppercase.
+
+**if repaired == reference:** Compares the repaired DNA with the original reference sequence. If they match, the mission is completed; otherwise, the player tries again. 
+
+**pen.clear() and screen.update():** Remove previous drawings and refresh the window to display new information.
 
 
 
