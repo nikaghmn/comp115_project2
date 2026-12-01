@@ -6,8 +6,11 @@ For our second project in comp 115 we decided to do a game about genetics called
 It is a game with three different missions for you to complete.
 
 The three missions are about three different mutations Missense, Nonsense and Frameshift. 
+
 Missense mutations are when a single amino acid base is switched for a different one.
+
 Frameshift mutations shift three grouped amino acids and alter them.
+
 Nonsense mutations change an amino acid which results the group to be changed into a stop codon. 
 
 # How to play
