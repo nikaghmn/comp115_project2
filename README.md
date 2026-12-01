@@ -1,6 +1,6 @@
 
-## Gene fix
-# Description
+# Gene fix
+## Description
 
 For our second project in comp 115 we decided to do a game about genetics called Gene Fix. 
 It is a game with three different missions for you to complete.
@@ -13,7 +13,7 @@ The three missions are about three different mutations Missense, Nonsense and Fr
 
 - Nonsense mutations change an amino acid which results the group to be changed into a stop codon. 
 
-# How to play
+## How to play
 Run the code and you will see a screen with two DNA sequences, one is a reference the other is the mutated one that you need to fix
 
 You will also see a bar in the middle which you will need to type into
@@ -29,7 +29,7 @@ Once you have entered the correct base you will be taken to the next mission
 Complete the rest of the missions and you are done!
 
 
-#How the code works:
+## How the code works:
 Lists (references, mutations, titles, explanations): Store the information for the three missions. Each index represents a different mission 
 Dictionary(colors): connect each nucleotide (A,C,T,G) to its corresponding color.
 write_text(pen, text, x, y): this function displays the texts at a specific position in the Turtle window using x and y coordinates. 
